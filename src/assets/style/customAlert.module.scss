@@ -1,0 +1,39 @@
+@use "./Global/vars" as *;
+
+.customAlertContainer {
+    width: 300px;
+    height: 200px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+    border-radius: 10px;
+    background: #111;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    padding: 30px 0;
+
+    p {
+        text-align: center;
+        font-size: 15px;
+        color: $white;
+    }
+
+    button {
+        outline: 0 none;
+        border: 0 none;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 3px 1px 4px 0px rgba(0, 0, 0, 0.2509803922);
+        color: $black;
+        padding: 10px 60px;
+        width: fit-content;
+        margin: 0 auto;
+        border-radius: 15px;
+        font-family: $peyda;
+    }
+}

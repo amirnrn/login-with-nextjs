@@ -1,0 +1,13 @@
+@use "./vars" as *;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    font-family: $peyda;
+    margin: 0;
+}
